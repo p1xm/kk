@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AY Admin</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090909;color:#eee;font-family:Arial,sans-serif}.wrap{max-width:1000px;margin:auto;padding:30px}.top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #292929;padding-bottom:20px}.logo{font-size:30px;letter-spacing:4px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:25px}.card{background:#111;border:1px solid #292929;padding:22px;border-radius:14px}.card b{font-size:28px}.form{margin-top:25px;background:#111;border:1px solid #292929;padding:25px;border-radius:14px}.form input,.form textarea,.form select{width:100%;margin:7px 0 15px;padding:12px;background:#080808;border:1px solid #333;color:#fff;border-radius:8px}.btn{background:#eee;color:#111;border:0;padding:11px 18px;border-radius:8px;cursor:pointer}.muted{color:#888}.login{max-width:420px;margin:12vh auto}.hidden{display:none}.products{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}.p{border:1px solid #292929;padding:15px;background:#101010}.p img{width:100%;aspect-ratio:3/4;object-fit:cover;background:#222}.p button{margin-top:10px}@media(max-width:700px){.grid,.products{grid-template-columns:1fr}.wrap{padding:18px}}
+</style></head><body>
+<div class="wrap">
+<div id="login" class="login card"><h1>AY Admin</h1><p class="muted">لوحة تحكم الأتيليه</p><input id="pass" type="password" placeholder="كلمة المرور"><button class="btn" onclick="login()">دخول</button><p id="err"></p></div>
+<div id="app" class="hidden">
+<div class="top"><div class="logo">AY</div><button class="btn" onclick="logout()">خروج</button></div>
+<div class="grid"><div class="card"><b id="count">0</b><p>عدد الفساتين</p></div><div class="card"><b>2</b><p>المجموعات</p></div><div class="card"><b>جاهز</b><p>حالة الموقع</p></div></div>
+<div class="form"><h2>إضافة فستان</h2><input id="name" placeholder="اسم الفستان"><select id="cat"><option>زفاف</option><option>سهرة</option></select><input id="price" placeholder="السعر أو السعر عند الطلب"><textarea id="desc" placeholder="وصف الفستان"></textarea><input id="img" type="file" accept="image/*"><button class="btn" onclick="addProduct()">إضافة للموقع</button></div>
+<div class="form"><h2>الفساتين الحالية</h2><div class="products" id="products"></div></div>
+</div></div>
+<script>
+const KEY='ay_products_v1';
+function login(){if(document.getElementById('pass').value==='AY2026'){sessionStorage.setItem('ayAdmin','1');show()}else document.getElementById('err').textContent='كلمة المرور غير صحيحة';}
+function show(){loginEl.style.display='none';app.classList.remove('hidden');render()}
+function logout(){sessionStorage.removeItem('ayAdmin');location.reload()}
+const loginEl=document.getElementById('login'),app=document.getElementById('app');
+if(sessionStorage.getItem('ayAdmin'))show();
+function get(){return JSON.parse(localStorage.getItem(KEY)||'[]')}
+function save(x){localStorage.setItem(KEY,JSON.stringify(x));render()}
+function addProduct(){const f=img.files[0];const r=new FileReader();r.onload=()=>{const a=get();a.push({name:name.value,cat:cat.value,price:price.value||'السعر عند الطلب',desc:desc.value,img:r.result});save(a);name.value=price.value=desc.value='';img.value=''};if(f)r.readAsDataURL(f);else{const a=get();a.push({name:name.value,cat:cat.value,price:price.value||'السعر عند الطلب',desc:desc.value,img:''});save(a)}}
+function del(i){const a=get();a.splice(i,1);save(a)}
+function render(){const a=get();count.textContent=a.length;products.innerHTML=a.map((p,i)=>`<div class="p">${p.img?`<img src="${p.img}">`:'<div style="aspect-ratio:3/4;background:#222;display:grid;place-items:center">AY</div>'}<h3>${p.name}</h3><small>${p.cat}</small><p>${p.price}</p><button class="btn" onclick="del(${i})">حذف</button></div>`).join('')}
+</script></body></html>

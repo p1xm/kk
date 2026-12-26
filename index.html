@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AY Atelier | فساتين زفاف وسهرة</title>
+<meta name="description" content="AY Atelier — فساتين زفاف وسهرة بتصميم فاخر.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap');
+:root{--bg:#070707;--card:#101010;--text:#f5f1ea;--muted:#aaa39a;--gold:#c7a56a;--line:#24211d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Cairo,sans-serif}
+a{text-decoration:none;color:inherit}.intro{position:fixed;inset:0;z-index:1000;background:#030303;display:grid;place-items:center;overflow:hidden;transition:opacity 1s,visibility 1s}.intro.hide{opacity:0;visibility:hidden;pointer-events:none}
+.tiles{position:absolute;inset:8%;display:grid;grid-template-columns:repeat(14,1fr);grid-template-rows:repeat(9,1fr);gap:5px;transform:perspective(900px) rotateX(7deg) scale(1.15);animation:wall 5s ease both}
+.tile{background:linear-gradient(145deg,#1b1b1b,#050505);border:1px solid #292929;box-shadow:inset 0 0 16px #000,0 2px 8px #000}
+@keyframes wall{from{transform:perspective(900px) rotateX(7deg) scale(1.35);opacity:0}to{transform:perspective(900px) rotateX(7deg) scale(1.05);opacity:1}}
+.logo3d{position:relative;font-family:"Playfair Display",serif;font-size:clamp(100px,20vw,260px);letter-spacing:-.08em;color:#e9dfcf;text-shadow:0 0 10px #fff4,10px 15px 0 #716047,20px 30px 30px #000;animation:logoIn 2s 1.3s both cubic-bezier(.2,.8,.2,1)}
+.logo3d:after{content:"AY";position:absolute;inset:12px 0 0 10px;color:#111;z-index:-1}
+@keyframes logoIn{from{opacity:0;transform:translateZ(-300px) scale(.65)}to{opacity:1;transform:translateZ(0) scale(1)}}
+.intro small{position:absolute;bottom:42px;color:#9b958b;letter-spacing:3px;font-size:10px}.skip{position:absolute;top:24px;left:24px;background:#ffffff10;border:1px solid #ffffff2b;color:#fff;padding:9px 15px;border-radius:999px;cursor:pointer}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:18px 5%;background:linear-gradient(#050505e8,transparent);backdrop-filter:blur(4px)}
+.brand{font-family:"Playfair Display";font-size:25px;letter-spacing:3px}.navlinks{display:flex;gap:28px;color:#ddd;font-size:14px}.navlinks a:hover{color:var(--gold)}
+.hero{min-height:100vh;display:grid;place-items:center;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 35%,#2b251d 0,#0b0a09 35%,#050505 70%)}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000b,#0000 45%,#000b),radial-gradient(ellipse at center,#fff1 0,#0000 48%);pointer-events:none}
+.hero-content{position:relative;text-align:center;max-width:900px;padding:120px 25px 80px}.eyebrow{color:var(--gold);letter-spacing:5px;font-size:12px}.hero h1{font-family:"Playfair Display",serif;font-size:clamp(48px,8vw,100px);line-height:1.05;margin:18px 0}.hero p{color:#c5c0b8;max-width:600px;margin:0 auto 30px}.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.btn{padding:13px 24px;border:1px solid #ffffff33;border-radius:999px}.btn.primary{background:var(--text);color:#111}.btn:hover{transform:translateY(-2px)}
+section{padding:100px 6%;max-width:1400px;margin:auto}.section-head{text-align:center;margin-bottom:45px}.section-head span{color:var(--gold);font-size:11px;letter-spacing:4px}.section-head h2{font-family:"Playfair Display";font-size:48px;margin:8px 0}.section-head p{color:var(--muted)}
+.collections{display:grid;grid-template-columns:1fr 1fr;gap:18px}.collection{min-height:520px;border:1px solid var(--line);position:relative;overflow:hidden;background:linear-gradient(145deg,#1a1713,#080808);display:flex;align-items:end;padding:35px}.collection:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,#000d)}.collection:nth-child(2){background:linear-gradient(145deg,#171717,#080808)}.collection>*{position:relative;z-index:1}.collection h3{font-family:"Playfair Display";font-size:42px;margin:0}.collection p{color:#bbb}.catalog{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.dress{background:var(--card);border:1px solid var(--line);overflow:hidden}.dress-img{aspect-ratio:3/4;background:radial-gradient(circle at 50% 30%,#665846,#15110c 50%,#050505);display:grid;place-items:center;color:#d8c7aa;font-family:"Playfair Display";font-size:30px}.dress-info{padding:18px}.dress-info small{color:var(--gold)}.dress-info h3{margin:5px 0}.dress-info p{color:#aaa;font-size:13px}.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.about-box{border:1px solid var(--line);min-height:420px;background:radial-gradient(circle,#2a241c,#090909);display:grid;place-items:center;font-family:"Playfair Display";font-size:90px;color:#d2b47b}.about p{color:#aaa;line-height:2}.contact{border-top:1px solid var(--line);text-align:center}.contact .links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px}.contact a{border:1px solid var(--line);padding:12px 20px;border-radius:999px}.contact a:hover{border-color:var(--gold);color:var(--gold)}footer{text-align:center;padding:35px;color:#777;border-top:1px solid var(--line);font-size:12px}
+@media(max-width:800px){.navlinks{display:none}.collections,.about{grid-template-columns:1fr}.catalog{grid-template-columns:1fr 1fr}.collection{min-height:380px}.section-head h2{font-size:38px}}
+@media(max-width:520px){.catalog{grid-template-columns:1fr}.hero h1{font-size:50px}}
+</style>
+</head>
+<body>
+<div class="intro" id="intro">
+  <button class="skip" onclick="skipIntro()">تخطي المقدمة</button>
+  <div class="tiles" id="tiles"></div>
+  <div class="logo3d">AY</div>
+  <small>ATELIER · WEDDING & EVENING</small>
+</div>
+
+<nav>
+  <a class="brand" href="#">AY</a>
+  <div class="navlinks">
+    <a href="#collections">المجموعات</a><a href="#dresses">الفساتين</a><a href="#about">عن الأتيليه</a><a href="#contact">احجزي موعدك</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">AY ATELIER · LUXURY DRESSES</div>
+    <h1>لحظتكِ<br>تستحق فستانًا استثنائيًا</h1>
+    <p>فساتين زفاف وسهرة بتفاصيل راقية، مصممة لتكون جزءًا من أجمل لحظاتكِ.</p>
+    <div class="btns"><a class="btn primary" href="#dresses">اكتشفي المجموعة</a><a class="btn" href="#contact">احجزي موعدك</a></div>
+  </div>
+</header>
+
+<section id="collections">
+  <div class="section-head"><span>THE COLLECTIONS</span><h2>مجموعاتنا</h2><p>اختاري الإطلالة التي تشبه لحظتك.</p></div>
+  <div class="collections">
+    <article class="collection"><div><small>01 · BRIDAL</small><h3>فساتين الزفاف</h3><p>تصميمات فاخرة للحظة لا تتكرر.</p><a class="btn" href="#dresses">اكتشفي المجموعة</a></div></article>
+    <article class="collection"><div><small>02 · EVENING</small><h3>فساتين السهرة</h3><p>أناقة تلفت الأنظار في كل مناسبة.</p><a class="btn" href="#dresses">اكتشفي المجموعة</a></div></article>
+  </div>
+</section>
+
+<section id="dresses">
+  <div class="section-head"><span>CURATED PIECES</span><h2>مختارات من الفساتين</h2><p>يمكن إدارة هذه المنتجات لاحقًا من لوحة التحكم.</p></div>
+  <div class="catalog">
+    <article class="dress"><div class="dress-img">AY · 01</div><div class="dress-info"><small>زفاف</small><h3>فستان إيليت</h3><p>تفاصيل ناعمة وقصة فاخرة.</p></div></article>
+    <article class="dress"><div class="dress-img">AY · 02</div><div class="dress-info"><small>سهرة</small><h3>فستان لونا</h3><p>إطلالة أنيقة بلمسة عصرية.</p></div></article>
+    <article class="dress"><div class="dress-img">AY · 03</div><div class="dress-info"><small>زفاف</small><h3>فستان روز</h3><p>تصميم هادئ بتفاصيل راقية.</p></div></article>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="about-box">AY</div>
+  <div><div class="section-head" style="text-align:right"><span>OUR STORY</span><h2>فنّ يصنع اللحظة</h2></div><p>في AY Atelier نؤمن أن الفستان ليس مجرد قطعة من الأزياء، بل جزء من ذكرى ستبقى معكِ. لذلك نهتم بالتفاصيل، الخامات، القصّات والتجربة من أول اختيار حتى اللحظة الأخيرة.</p></div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="section-head"><span>BOOK YOUR APPOINTMENT</span><h2>احجزي موعدك</h2><p>تواصلي معنا لاختيار إطلالتكِ وتجربة المجموعة.</p></div>
+  <div class="links"><a href="#">واتساب</a><a href="#">اتصال</a><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">الموقع على الخريطة</a></div>
+</section>
+<footer>© 2026 AY Atelier — Wedding & Evening Dresses</footer>
+
+<script>
+const tiles=document.getElementById('tiles');
+for(let i=0;i<126;i++){const d=document.createElement('div');d.className='tile';d.style.animationDelay=(Math.random()*1.2)+'s';tiles.appendChild(d)}
+function skipIntro(){document.getElementById('intro').classList.add('hide');sessionStorage.setItem('ayIntroSeen','1')}
+if(sessionStorage.getItem('ayIntroSeen')) document.getElementById('intro').classList.add('hide');
+setTimeout(()=>document.getElementById('intro').classList.add('hide'),6500);
+</script>
+</body>
+</html>
